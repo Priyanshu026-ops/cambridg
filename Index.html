@@ -1,0 +1,119 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>CAMBRIDGE ENGLISH ACADEMY</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+    background:black;
+    color:white;
+    text-align:center;
+    font-family:Arial;
+    margin:0;
+    padding:20px;
+}
+
+h1{
+    background:black;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    font-family:cursive;
+}
+
+h2{
+    margin-top:50px;
+    font-family:cursive;
+}
+
+img{
+    border-radius:15px;
+    transition:transform 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+    cursor:pointer;
+    max-width:90%;
+}
+
+img:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 20px rgb(220,225,230);
+}
+
+h3{
+    width:80%;
+    margin:auto;
+    margin-top:20px;
+    line-height:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>CAMBRIDGE ENGLISH ACADEMY</h1>
+
+<!-- Entrance -->
+
+<h2>Entrance</h2>
+
+<img src="entrance1.jpg"
+height="450"
+width="650"
+onclick="openEntrancePage()">
+
+<h3>
+The grand entrance of Cambridge English Academy welcomes students with a beautiful and decorative gateway that reflects discipline, learning, and positivity. The elegant arch design and peaceful surroundings create a warm and inspiring atmosphere for every student entering the school.</h3>
+
+<!-- Building -->
+
+<h2>Building Of The School</h2>
+
+<img src="building2.jpg"
+height="350"
+width="500"
+onclick="openBuildingPage()">
+
+<h3>
+The building of Cambridge English Academy stands as a symbol of education, growth, and opportunity. With its spacious campus, multi-story structure, and open surroundings, the school provides a comfortable and positive environment for students to learn, explore, and build a bright future.
+</h3>
+
+<!-- Educational Tour -->
+
+<h2>Educational Tour</h2>
+
+<img src="trip1.jpg"
+height="350"
+width="500"
+onclick="openTripPage()">
+
+<h3>
+Students of Cambridge English Academy enjoying an educational tour to Nalanda, a place known for its rich history and ancient learning heritage. Such trips help students gain knowledge beyond classrooms, explore new places, and create unforgettable memories with friends and teachers.
+</h3>
+
+
+<script>
+
+function openEntrancePage(){
+    window.location.href = "entrance.html";
+}
+
+function openBuildingPage(){
+    window.location.href = "building.html";
+}
+
+function openTripPage(){
+    window.location.href = "trip.html";
+}
+
+</script>
+
+</body>
+</html>

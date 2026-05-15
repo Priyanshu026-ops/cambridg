@@ -1,0 +1,73 @@
+<!-- building.html -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Building Gallery</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+background:black;
+color:white;
+text-align:center;
+font-family:Arial;
+padding:20px;
+}
+
+.gallery{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.frame{
+padding:10px;
+border-radius:15px;
+}
+
+.frame img{
+width:400px;
+max-width:90%;
+height:auto;
+border-radius:10px;
+transition:0.3s;
+}
+
+.frame img:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px rgb(220,225,230);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>School Building Gallery</h1>
+
+<div class="gallery">
+
+<div class="frame">
+<img src="building1.jpg">
+</div>
+
+<div class="frame">
+<img src="building2.jpg">
+</div>
+
+</div>
+
+<h3>
+Students of Cambridge English Academy enjoying an educational tour to Nalanda, a place known for its rich history and ancient learning heritage. Such trips help students gain knowledge beyond classrooms, explore new places, and create unforgettable memories with friends and teachers.
+</h3>
+
+</body>
+</html>
